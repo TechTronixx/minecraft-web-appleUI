@@ -7,6 +7,10 @@
 ![Issues](https://img.shields.io/github/issues/TechTronixx/minecraft-web-appleUI)
 ![Last commit](https://img.shields.io/github/last-commit/TechTronixx/minecraft-web-appleUI)
 
+[![Minecraft Apple-style landing page](.github/screenshot.webp)](https://minecraft-apple-ui.vercel.app/)
+
+**[Live demo →](https://minecraft-apple-ui.vercel.app/)**
+
 A single-file, Apple-inspired landing page for Minecraft: Java Edition, built with plain HTML, CSS, and JavaScript — no frameworks, no build step, no dependencies. The whole page lives in `index.html`: markup, styles, and script inline, with draggable 3D CSS cubes, a detonatable TNT block, and two scroll-snap carousels, all styled after Apple's product-page aesthetic.
 
 ## Features
